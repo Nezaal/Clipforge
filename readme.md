@@ -1,3 +1,6 @@
+# ClipForge — Project Structure
+
+```plaintext
 clipforge/
 │
 ├── apps/                          # Deployable applications
